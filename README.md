@@ -17,4 +17,13 @@ Seemed like pretty good approaches for Python, so just copied for Rust. Release 
 ### Python
 This one got a bit more challenging. Used the fact that any squares would have two points in the same row. Had an idea for how to handle rotation, but it took some time to get it to work correctly. Felt kinda brute force and part two took about five seconds to run
 ### Rust
-TBD
+TODO
+
+## Day 4
+### Python
+#### Part1
+Looks like brute force might work, especially if we short-cut a couple things, as eight question marks is the worst case. Yes, that works for part one in about 3 seconds
+#### Part2
+Predictably, it does not work for part two. Let's try working from the longest backward with a custom comparison. No, how about forward with a custom compare. Yes, takes about 0.16 seconds
+### Rust
+TODO
