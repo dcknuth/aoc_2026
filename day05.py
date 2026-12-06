@@ -1,4 +1,4 @@
-# Advent of Code day 4
+# Advent of Code day 5
 from time_it import time_it
 from itertools import product
 
