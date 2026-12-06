@@ -21,9 +21,19 @@ TODO
 
 ## Day 4
 ### Python
-#### Part1
+#### Part 1
 Looks like brute force might work, especially if we short-cut a couple things, as eight question marks is the worst case. Yes, that works for part one in about 3 seconds
-#### Part2
+#### Part 2
 Predictably, it does not work for part two. Let's try working from the longest backward with a custom comparison. No, how about forward with a custom compare. Yes, takes about 0.16 seconds
 ### Rust
 TODO
+
+## Day 5
+### Python
+#### Part 1
+This part can be brut forced without too much code. 0.0004733 seconds
+#### Part 2
+This part cannot be brut forced, as predicted, with only a bit of variation in the problem from what I expected. I tried a brute force that would finish in two hours and it did't work. I then tried saving new display states and trying new button presses only on those and that worked (after an incorrect implementation). It was reasonably fast with a time of 0.0211638 seconds
+### Rust
+TODO
+
