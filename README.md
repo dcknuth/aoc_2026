@@ -37,3 +37,11 @@ This part cannot be brut forced, as predicted, with only a bit of variation in t
 ### Rust
 TODO
 
+## Day 6
+### Python
+#### Part 1
+I used NetworkX and found corners, then the midpoints then the center. It took some time to get coded up, but the idea worked in about 0.009 seconds of runtime
+#### Part 2
+I pushed all the nodes into a 2D matrix which again took some coding. Then I assumed relative position checks would work with edge lengths of 1 as there were test points outside my minimal matrix. Then I used NumPy to do the flips and rotations and there was a constant x and y offset, so this also worked. It took a bunch of code, but ran in 0.1 seconds. Didn't optimize
+### Rust
+TODO
