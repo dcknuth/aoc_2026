@@ -45,3 +45,21 @@ I used NetworkX and found corners, then the midpoints then the center. It took s
 I pushed all the nodes into a 2D matrix which again took some coding. Then I assumed relative position checks would work with edge lengths of 1 as there were test points outside my minimal matrix. Then I used NumPy to do the flips and rotations and there was a constant x and y offset, so this also worked. It took a bunch of code, but ran in 0.1 seconds. Didn't optimize
 ### Rust
 TODO
+
+## Day 7
+### Python
+#### Part 1
+There is a bit of code, but was straightforward
+#### Part 2
+Didn't work with just part one's code. Needed to recognize that things need to be found that don't start the line. Even then, it didn't work. Then noted some nodes seem equivalent. I keep adding ways to resolve and get equivalents, but still in progress
+### Rust
+TODO
+
+## Day 8
+### Python
+#### Part 1
+Brute force works and coding is pretty quick. Ran in about one millisecond
+#### Part 2
+Brute force melts down, so I looked for a repeating sequence. That failed, so I guess I need a number theory or position tracking method. After a few hours, I was getting nowhere, so I asked a limited question of an LLM to get a formula based on the position/index. With some testing and minor updates, that worked and ran in about 1.5 ms
+### Rust
+TODO
